@@ -1,9 +1,9 @@
 # Install instruction
 <BR>
-< For Debian 8 (linaro 16.09) on Dragon Board 410c ><BR>
-****Note <br>
-  Debian 9 is not recommend <br><br> 
-  If you want to know details show [here](https://github.com/Azure/iot-edge/issues/353)<BR> 
+< For Debian 8 (linaro 16.09) on Dragon Board 410c >
+Note <br>
+Debian 9 is not recommend <BR>  
+If you want to know details show here https://github.com/Azure/iot-edge/issues/353 
 <BR> 
 1. prepare your Db410c <BR>
 sudo apt-get update  <BR>
